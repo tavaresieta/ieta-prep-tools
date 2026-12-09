@@ -1,3 +1,15 @@
 # IETA Briefing Memory — Last 7 Editions
 <!-- This file is maintained automatically by the daily briefing routine.
      Do not edit manually. Format: Date | Headline | URL -->
+<!-- 2026-12-09 | Finance Ministry opens two public consultations on SBCE decrees covering emissions monitoring and credit compensation | https://www.gov.br/fazenda/pt-br/assuntos/noticias/fazenda-abre-consulta-publica-sobre-regras-para-empresas-que-vao-medir-emissoes-no-mercado-de-carbono -->
+<!-- 2026-12-09 | Mattos Filho and Mayer Brown confirm PBCE draft lets voluntary projects migrate to the regulated market subject to anti-fraud safeguards | https://www.mattosfilho.com.br/unico/consultapublica-regulacao-sbce/ -->
+<!-- 2026-12-09 | Observatório do Clima launches manifesto demanding Marina Silva's return to the Ministry of Environment | https://climainfo.org.br/2026/12/08/observatorio-do-clima-lanca-manifesto-pelo-retorno-de-marina-silva-ao-ministerio-do-meio-ambiente/ -->
+<!-- 2026-12-09 | B3 and Finance Ministry cooperation agreement continues to frame the week's regulatory agenda | https://www.carboncreditmarkets.com/en/single-post/49th-week-ccm-2026-laying-the-groundwork-sbce-with-b3-cvm-and-careg-angola-builds-carbon-market -->
+<!-- 2026-12-09 | SEMC-designated Regulatory Affairs Chamber (CAREG) now covers 11 sector entities | https://www.mayerbrown.com/en/insights/publications/2026/12/carbon-market-semc-opens-public-consultation-on-the-activities-sources-and-gases-regulated-under-the-sbce-and-designates-the-entities-to-compose-careg -->
+<!-- 2026-12-09 | PBCE methodology accreditation seen as building block for Brazil's future ITMO exports | https://carbon-pulse.com/578674/ -->
+<!-- 2026-12-09 | ICMBio public consultation on private carbon projects in federal conservation units runs to 23 December | https://brasilparticipativo.presidencia.gov.br/processes/portaria-projetosprivadoscreditosdecarbono-psa-ucsfederais -->
+<!-- 2026-12-09 | EU allowance futures slipped to €84.01 last Friday ahead of final 2026 auction window | https://bsustainable.today/articles/eu-carbon-slips-to-84-01-on-friday-ending-the-week-0-7-lower-daily-prices-auctions-and-ets-reform-compared -->
+<!-- 2026-12-09 | ICVCM Indigenous Peoples' rights consultation closed 3 December with next assessment batch still pending | https://icvcm.org/topic/assessment/ -->
+<!-- 2026-12-09 | EU Market Stability Reserve amendment awaits Official Journal publication after October political agreement | https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/ets2-council-signs-off-on-rules-strengthening-the-market-stability-reserve/ -->
+<!-- 2026-12-09 | ICAO second-phase CORSIA eligible programme roster expands to four approved and seven under review | https://www.icao.int/sites/default/files/EURNAT/Documents/EUR%20and%20Nat%20Docs/Environment/2026%20Webinar%20CEEUs%20and%20LoA%20/ICAO-EURNAT-CEEUs-LoA-Webinar_October-2026.pdf -->
+<!-- 2026-12-09 | CBAM compliance is now operational for Brazilian steel and aluminium exporters, with downstream extension still pending | https://datamarnews.com/noticias/cbam-reshapes-brazilian-steel-and-aluminum-exports-to-europe/ -->
